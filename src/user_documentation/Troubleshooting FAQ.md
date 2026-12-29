@@ -259,7 +259,7 @@ This covers the know download issues and solutions.
 > If you have a customised installation of Windows and cannot access UAC try the following:
 >
 > > 1. Create a basic user account (Accounts -> Other users then add other user, click on Users, more actions and create new user)
-> > 2. Login to that account - start Skyrim to add the registry entries for that user
+> > 2. Login to that account - start the games you want to use Wabbajack with to add the registry entries for that user
 > > 3. Log back into your primary account
 > > 4. Hold shift, right click the .exe which will give a "Run as different user" command
 > > 5. Select your created basic user
